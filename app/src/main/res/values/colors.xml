@@ -1,0 +1,20 @@
+<resources>
+
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#1B5E20</color>
+    <color name="purple_700">#3700B3</color>
+
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <color name="VERDE">#00C853</color>
+    <color name="VERDE_ESCURO">#1B5E20</color>
+    <color name="QUASE_VERDE">#A5D6A7</color>
+    <color name="gray">#BDBDBD</color>
+
+</resources>
